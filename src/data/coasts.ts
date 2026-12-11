@@ -1,0 +1,28 @@
+import { CoastalZone } from '@/types';
+
+export const spanishCoastZones: CoastalZone[] = [
+  { id: 'barcelona', name: 'Barcelona', country: 'Spain', latitude: 41.39, longitude: 2.17, boundingBox: [41.2, 1.8, 41.6, 2.5] },
+  { id: 'valencia', name: 'Valencia', country: 'Spain', latitude: 39.47, longitude: -0.38, boundingBox: [39.3, -0.7, 39.7, -0.1] },
+  { id: 'malaga', name: 'Málaga', country: 'Spain', latitude: 36.72, longitude: -4.42, boundingBox: [36.5, -4.8, 37.0, -4.0] },
+  { id: 'cadiz', name: 'Cádiz', country: 'Spain', latitude: 36.53, longitude: -6.29, boundingBox: [36.3, -6.7, 36.8, -5.9] },
+  { id: 'almeria', name: 'Almería', country: 'Spain', latitude: 36.84, longitude: -2.46, boundingBox: [36.6, -2.9, 37.1, -2.0] },
+  { id: 'tarifa', name: 'Tarifa', country: 'Spain', latitude: 36.01, longitude: -5.61, boundingBox: [35.8, -6.0, 36.2, -5.2] },
+  { id: 'granada', name: 'Granada', country: 'Spain', latitude: 36.74, longitude: -3.60, boundingBox: [36.5, -4.0, 37.0, -3.2] },
+  { id: 'cartagena', name: 'Cartagena', country: 'Spain', latitude: 37.60, longitude: -0.99, boundingBox: [37.4, -1.3, 37.8, -0.7] },
+  { id: 'murcia', name: 'Mar Menor', country: 'Spain', latitude: 37.75, longitude: -0.75, boundingBox: [37.6, -1.0, 37.9, -0.5] },
+  { id: 'gijon', name: 'Gijón', country: 'Spain', latitude: 43.53, longitude: -5.66, boundingBox: [43.3, -6.0, 43.8, -5.3] },
+  { id: 'santander', name: 'Santander', country: 'Spain', latitude: 43.46, longitude: -3.80, boundingBox: [43.2, -4.2, 43.7, -3.4] },
+  { id: 'bilbao', name: 'Bilbao', country: 'Spain', latitude: 43.26, longitude: -2.93, boundingBox: [43.1, -3.2, 43.4, -2.7] },
+  { id: 'santjausti', name: 'Sant Jaume', country: 'Spain', latitude: 43.32, longitude: -1.83, boundingBox: [43.1, -2.1, 43.5, -1.6] },
+  { id: 'palma', name: 'Palma de Mallorca', country: 'Spain', latitude: 39.57, longitude: 2.65, boundingBox: [39.3, 2.3, 39.8, 3.0] },
+  { id: 'ibiza', name: 'Ibiza', country: 'Spain', latitude: 38.91, longitude: 1.42, boundingBox: [38.7, 1.1, 39.1, 1.7] },
+  { id: 'menorca', name: 'Menorca', country: 'Spain', latitude: 39.87, longitude: 4.32, boundingBox: [39.7, 4.0, 40.0, 4.6] },
+  { id: 'tenerife', name: 'Tenerife', country: 'Spain', latitude: 28.29, longitude: -16.63, boundingBox: [28.0, -17.0, 28.6, -16.2] },
+  { id: 'lanzarote', name: 'Lanzarote', country: 'Spain', latitude: 28.95, longitude: -13.55, boundingBox: [28.7, -13.9, 29.2, -13.2] },
+  { id: 'cagliari', name: 'Cagliari', country: 'Spain', latitude: 39.22, longitude: 9.12, boundingBox: [39.0, 8.8, 39.4, 9.4] },
+  { id: 'calpe', name: 'Calp', country: 'Spain', latitude: 38.35, longitude: -0.10, boundingBox: [38.2, -0.4, 38.5, 0.2] },
+  { id: 'alicante', name: 'Alacant', country: 'Spain', latitude: 38.35, longitude: -0.48, boundingBox: [38.1, -0.8, 38.6, -0.2] },
+  { id: 'cadiz2', name: 'Conil', country: 'Spain', latitude: 36.15, longitude: -6.06, boundingBox: [35.9, -6.4, 36.4, -5.7] },
+  { id: 'huelva', name: 'Huelva', country: 'Spain', latitude: 37.26, longitude: -6.94, boundingBox: [37.0, -7.3, 37.5, -6.5] },
+  { id: 'cadsur', name: 'Cádiz Sur', country: 'Spain', latitude: 36.50, longitude: -6.30, boundingBox: [36.3, -6.7, 36.7, -5.9] },
+];
